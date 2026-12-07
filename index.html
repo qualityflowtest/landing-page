@@ -12,7 +12,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
     
     <!-- Icons (Lucide) -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/lucide@latest" defer></script>
     
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
@@ -193,7 +193,7 @@
                         </div>
                     </div>
                     <div class="video-mockup-body">
-                        <video controls autoplay muted loop playsinline poster="GravarTela-poster.jpg" class="web-auto-video">
+                        <video controls autoplay muted loop playsinline preload="metadata" poster="GravarTela-poster.jpg" class="web-auto-video">
                             <source src="GravarTela.mp4" type="video/mp4">
                             <source src="GravarTela.webm" type="video/webm">
                             Seu navegador não suporta a tag de vídeo.
@@ -265,7 +265,7 @@
             </div>
 
             <div class="showcase-image reveal">
-                <video src="Performance.mp4" controls autoplay muted loop class="perf-video">
+                <video src="Performance.mp4" controls autoplay muted loop playsinline preload="metadata" class="perf-video">
                     Seu navegador não suporta a tag de vídeo.
                 </video>
             </div>
